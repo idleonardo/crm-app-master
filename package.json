@@ -23,7 +23,7 @@
     "jspdf": "^3.0.2",
     "lucide-react": "^0.542.0",
     "mathjax-full": "^3.2.2",
-    "next": "15.4.4",
+    "next": "15.4.10",
     "prisma": "^6.15.0",
     "react": "19.1.0",
     "react-dom": "19.1.0",
